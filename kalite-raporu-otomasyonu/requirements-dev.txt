@@ -1,0 +1,3 @@
+pytest
+formulas   # Excel formüllerini doğrulayan test için
+pymupdf    # PDF içeriğini okuyan test için

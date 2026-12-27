@@ -1,0 +1,7 @@
+﻿no;durum;olcu_mm;renk;dairesellik;nedenler
+1;UYGUN;19.92;kırmızı;0,977;
+2;UYGUN;20.14;kırmızı;0,975;
+3;RED;21.90;kırmızı;0,978;Çap 21.90 mm (beklenen 20 ± 0.5)
+4;RED;18.55;kırmızı;0,975;Çap 18.55 mm (beklenen 20 ± 0.5)
+5;RED;19.92;mavi;0,976;Renk uyuşmuyor (beklenen kırmızı, bulunan mavi)
+6;RED;19.97;sarı;0,976;Renk uyuşmuyor (beklenen kırmızı, bulunan sarı)

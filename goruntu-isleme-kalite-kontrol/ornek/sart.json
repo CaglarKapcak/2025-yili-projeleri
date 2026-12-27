@@ -1,0 +1,7 @@
+{
+  "sekil": "daire",
+  "olcu_mm": [20.0],
+  "tolerans_mm": 0.5,
+  "olcek_px_mm": 4.0,
+  "renk": {"ad": "kırmızı", "hue": 0, "hue_tol": 12, "min_doygunluk": 60}
+}
